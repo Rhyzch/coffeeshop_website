@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Athena's Café - Home</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+	<nav class="navbar">
+		<div class="nav-container">
+			<input type="checkbox" id="menu-toggle" style="display: none;">
+
+			<div class="nav-content">
+				<div class="nav-logo">
+					<div class="logo-icon">
+						<img src="https://i.ibb.co/SDnjdTv8/coffee-logo.png" alt="coffee-logo" width="50" height="50">
+					</div>
+					<div>
+						<span class="logo-text">Athena's Café</span>
+						<div class="logo-subtitle">Artisan Coffee House</div>
+					</div>
+				</div>
+				<div class="nav-links">
+					<a href="index.html" class="nav-link active">Home</a>
+					<a href="menu.html" class="nav-link">Menu</a>
+					<a href="events.html" class="nav-link">Events</a>
+				</div>
+
+				<label for="menu-toggle" class="mobile-menu-btn">
+					<svg id="menu-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+						<line x1="4" y1="6" x2="20" y2="6"/>
+						<line x1="4" y1="12" x2="20" y2="12"/>
+						<line x1="4" y1="18" x2="20" y2="18"/>
+					</svg>
+					<svg id="close-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: none;">
+						<line x1="18" y1="6" x2="6" y2="18"/>
+						<line x1="6" y1="6" x2="18" y2="18"/>
+					</svg>
+				</label>
+			</div>
+
+			<div class="mobile-menu" id="mobile-menu">
+				<a href="index.html" class="mobile-link active">Home</a>
+				<a href="menu.html" class="mobile-link">Menu</a>
+				<a href="events.html" class="mobile-link">Events</a>
+			</div>
+		</div>
+	</nav>
+    <main>
+        <section class="hero">
+            <img src="https://images.unsplash.com/photo-1753360931210-78af2620eda5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBjYWYlQzMlQTklMjBpbnRlcmlvciUyMHdhcm0lMjBsaWdodGluZ3xlbnwxfHx8fDE3NTc2MDU4NDR8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Modern café interior with warm lighting" class="hero-image">
+            <div class="hero-overlay"></div>
+            
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-icon">
+						<img src = "https://i.ibb.co/SDnjdTv8/coffee-logo.png" alt = "coffee-logo" width = "100" height = "100">
+                    </div>
+                    <h1 class="hero-title">Athena's Café</h1>
+                    <p class="hero-subtitle">Artisan Coffee • Community Spirit</p>
+                    <p class="hero-description">
+                        Where every cup tells a story and every visit creates lasting memories. 
+                        Experience the perfect blend of quality, warmth, and community.
+                    </p>
+                    <div class="hero-manager">Managed by Athena Del Alcazar</div>
+                </div>
+            </div>
+        </section>
+        <section class="features">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Why Choose Athena's Café?</h2>
+                    <p>We're more than just a coffee shop - we're your neighborhood gathering place</p>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon green">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="8" r="7"/>
+                                <polyline points="8.21,13.89 7,23 12,20 17,23 15.79,13.88"/>
+                            </svg>
+                        </div>
+                        <h3>Premium Quality</h3>
+                        <p>Sourced from the finest coffee farms worldwide, expertly roasted to perfection for an exceptional taste experience.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon brown">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                            </svg>
+                        </div>
+                        <h3>Community Focus</h3>
+                        <p>A welcoming space where neighbors become friends, hosting events and creating connections that last.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon light">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                            </svg>
+                        </div>
+                        <h3>Cozy Atmosphere</h3>
+                        <p>Thoughtfully designed spaces with warm lighting and comfortable seating for work, relaxation, or connection.</p>
+                    </div>
+                </div>
+                <div class="contact-section">
+                    <div class="contact-card">
+                        <div class="contact-header">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                    <circle cx="12" cy="10" r="3"/>
+                                </svg>
+                            </div>
+                            <h2>Visit Our Café</h2>
+                        </div>
+                        
+                        <div class="contact-items">
+                            <div class="contact-item">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                    <circle cx="12" cy="10" r="3"/>
+                                </svg>
+                                <div>
+                                    <h3>Address</h3>
+                                    <p>Moret Street, Espana Blvd,</p>
+                                    <p class="text-muted">Manila</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                    <polyline points="22,6 12,13 2,6"/>
+                                </svg>
+                                <div>
+                                    <h3>Email</h3>
+                                    <p>athenascafe@gmail.com</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                </svg>
+                                <div>
+                                    <h3>Phone</h3>
+                                    <p>(02) 8256-4398</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="map-card">
+                        <h3>Find Us</h3>
+                        <div class="map-placeholder"> 
+                            <div class="map-content"> 
+                                <div class="map-icon">
+                                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                        <circle cx="12" cy="10" r="3"/>
+                                    </svg>
+                                </div>
+                                <p class="map-text">Interactive Map</p>
+                                <p class="map-subtext">Moret Street, Espana Blvd, Manila </p>
+                                <p class="map-hint"><a href="https://maps.app.goo.gl/1LuC2JTC5HUNzLq58">Click to view directions</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="promo-section">
+                    <div class="promo-content">
+                        <div class="promo-text">
+                            <div class="promo-badge">🎄 LIMITED TIME OFFER</div>
+                            <h2>Holiday Latte Special</h2>
+                            <div class="promo-price">
+                                <span class="price">$7</span>
+                                <span class="price-text">seasonal lattes</span>
+                            </div>
+                            <p class="promo-date">December 1 - 31 only</p>
+                            <p class="promo-tagline">"Celebrate your December with a warm and fluffy drink!"</p>
+                        </div>
+                        <div class="promo-image">
+                            <img src="https://images.unsplash.com/photo-1558388728-b8076e41dbac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxob2xpZGF5JTIwY29mZmVlJTIwbGF0dGUlMjBzcGVjaWFsfGVufDF8fHx8MTc1NzYwNTY1M3ww&ixlib=rb-4.1.0&q=80&w=1080" alt="Holiday Coffee Promo" class="promo-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <div class="footer-logo">
+                            <div class="footer-logo-icon">
+								<img src = "https://i.ibb.co/SDnjdTv8/coffee-logo.png" alt = "coffee-logo" width = "50" height = "50">
+                            </div>
+                            <div>
+                                <span class="footer-logo-text">Athena's Café</span>
+                                <div class="footer-logo-subtitle">Artisan Coffee House</div>
+                            </div>
+                        </div>
+                        <p class="footer-description">
+                            Your neighborhood coffee shop where community meets quality. 
+                            Crafting perfect moments, one cup at a time.
+                        </p>
+                    </div>
+                    <div class="footer-section">
+                        <h3 class="footer-title">Quick Links</h3>
+                        <div class="footer-links">
+                            <a href="index.html" class="footer-link">Home</a>
+                            <a href="menu.html" class="footer-link">Menu & Prices</a>
+                            <a href="events.html" class="footer-link">Events</a>
+                        </div>
+                    </div>
+                    <div class="footer-section">
+                        <h3 class="footer-title">Contact</h3>
+                        <div class="footer-contact">
+                            <div class="footer-contact-item">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                    <circle cx="12" cy="10" r="3"/>
+                                </svg>
+                                <div>
+                                    <p>Moret Street, Espana Blvd, </p>
+                                    <p class="text-muted">Manila</p>
+                                </div>
+                            </div>
+                            <div class="footer-contact-item">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                </svg>
+                                <p>(02) 8256-4398</p>
+                            </div>
+                            <p>athenascafe@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="footer-section">
+                        <h3 class="footer-title">Hours</h3>
+                        <div class="footer-hours">
+                            <div class="footer-hours-header">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <polyline points="12,6 12,12 16,14"/>
+                                </svg>
+                                <span>Open Daily</span>
+                            </div>
+                            <div class="footer-hours-list">
+                                <p>Mon-Fri: 6:00 AM - 8:00 PM</p>
+                                <p>Sat-Sun: 7:00 AM - 9:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p class="copyright">
+                        © 2024 Athena's Café. All rights reserved. | Managed by Athena Del Alcazar
+                    </p>
+                    <div class="social-links">
+                        <span>Follow us:</span>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Twitter</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

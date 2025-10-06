@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Athena's Café - Menu</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+		<div class="nav-container">
+			<input type="checkbox" id="menu-toggle" style="display: none;">
+
+			<div class="nav-content">
+				<div class="nav-logo">
+					<div class="logo-icon">
+						<img src="https://i.ibb.co/SDnjdTv8/coffee-logo.png" alt="coffee-logo" width="50" height="50">
+					</div>
+					<div>
+						<span class="logo-text">Athena's Café</span>
+						<div class="logo-subtitle">Artisan Coffee House</div>
+					</div>
+				</div>
+				<div class="nav-links">
+					<a href="index.html" class="nav-link">Home</a>
+					<a href="menu.html" class="nav-link active">Menu</a>
+					<a href="events.html" class="nav-link">Events</a>
+				</div>
+
+				<label for="menu-toggle" class="mobile-menu-btn">
+					<svg id="menu-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+						<line x1="4" y1="6" x2="20" y2="6"/>
+						<line x1="4" y1="12" x2="20" y2="12"/>
+						<line x1="4" y1="18" x2="20" y2="18"/>
+					</svg>
+					<svg id="close-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: none;">
+						<line x1="18" y1="6" x2="6" y2="18"/>
+						<line x1="6" y1="6" x2="18" y2="18"/>
+					</svg>
+				</label>
+			</div>
+
+			<div class="mobile-menu" id="mobile-menu">
+				<a href="index.html" class="mobile-link">Home</a>
+				<a href="menu.html" class="mobile-link active">Menu</a>
+				<a href="events.html" class="mobile-link">Events</a>
+			</div>
+		</div>
+	</nav>
+    <main class="menu-page">
+        <div class="container">
+            <div class="page-header">
+                <div class="page-icon">
+                    <img src ="https://i.ibb.co/SDnjdTv8/coffee-logo.png" alt = "coffee-logo" width = "100" height = "100">
+                </div>
+                <h1>Our Menu</h1>
+                <p>Freshly crafted drinks and delicious treats made with premium ingredients</p>
+            </div>
+            <div class="menu-image">
+                <img src="https://cdn.pixabay.com/photo/2020/03/20/20/49/coffe-4951985_1280.jpg" alt="Coffee and pastries display">
+            </div>
+            <div class="menu-categories">
+                <div class="menu-category">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M18 8h1a4 4 0 0 1 0 8h-1"/>
+                                <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/>
+                                <line x1="6" y1="1" x2="6" y2="4"/>
+                                <line x1="10" y1="1" x2="10" y2="4"/>
+                                <line x1="14" y1="1" x2="14" y2="4"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h2>Coffee Drinks</h2>
+                            <p>Expertly crafted with premium beans</p>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h3>Espresso</h3>
+                                <div class="item-price">$3.00</div>
+                            </div>
+                            <p>Rich, concentrated coffee shot</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h3>Americano</h3>
+                                <div class="item-price">$3.50</div>
+                            </div>
+                            <p>Espresso with hot water</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h3>Cappuccino</h3>
+                                <div class="item-price">$4.00</div>
+                            </div>
+                            <p>Espresso with steamed milk foam</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h3>Latte</h3>
+                                <div class="item-price">$4.50</div>
+                            </div>
+                            <p>Smooth espresso with steamed milk</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h3>Mocha</h3>
+                                <div class="item-price">$5.00</div>
+                            </div>
+                            <p>Coffee meets chocolate perfection</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h3>Cold Brew</h3>
+                                <div class="item-price">$4.50</div>
+                            </div>
+                            <p>Slow-steeped, refreshing coffee</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-category">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17 8h1a4 4 0 1 1 0 8h-1"/>
+                                <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V8Z"/>
+                                <line x1="6" y1="1" x2="6" y2="4"/>
+                                <line x1="10" y1="1" x2="10" y2="4"/>
+                                <line x1="14" y1="1" x2="14" y2="4"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h2>Teas & Other Drinks</h2>
+                            <p>Refreshing alternatives for every taste</p>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h3>Matcha Latte</h3>
+                                <div class="item-price">$5.00</div>
+                            </div>
+                            <p>Premium Japanese green tea</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h3>Hot Chocolate</h3>
+                                <div class="item-price">$3.50</div>
+                            </div>
+                            <p>Rich, creamy comfort drink</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h3>Iced Lemon Tea</h3>
+                                <div class="item-price">$4.00</div>
+                            </div>
+                            <p>Refreshing citrus blend</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-category">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2a10 10 0 1 0 10 10 4 4 0 0 1-5-5 4 4 0 0 1-5-5"/>
+                                <path d="M8.5 8.5v.01"/>
+                                <path d="M16 15.5v.01"/>
+                                <path d="M12 12v.01"/>
+                                <path d="M11 17v.01"/>
+                                <path d="M7 14v.01"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h2>Pastries & Snacks</h2>
+                            <p>Fresh-baked daily with love</p>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h3>Croissant</h3>
+                                <div class="item-price">$3.00</div>
+                            </div>
+                            <p>Buttery, flaky French pastry</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h3>Muffin</h3>
+                                <div class="item-price">$3.50</div>
+                            </div>
+                            <p>Seasonal flavors, moist and delicious</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h3>Bagel with Cream Cheese</h3>
+                                <div class="item-price">$4.00</div>
+                            </div>
+                            <p>Toasted to perfection</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h3>Brownie</h3>
+                                <div class="item-price">$3.50</div>
+                            </div>
+                            <p>Decadent chocolate treat</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="special-offers">
+                <div class="offer-card green">
+                    <div class="offer-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9.813 15.904 9 18.75l-.813-2.846a4.5 4.5 0 0 0-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 0 0 3.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 0 0 3.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 0 0-3.09 3.09Z"/>
+                            <path d="M18.259 8.715 18 9.75l-.259-1.035a3.375 3.375 0 0 0-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 0 0 2.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 0 0 2.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 0 0-2.456 2.456Z"/>
+                        </svg>
+                    </div>
+                    <h3>Daily Special</h3>
+                    <p>Buy any coffee drink and get a pastry for <strong>20% off!</strong></p>
+                </div>
+
+                <div class="offer-card brown">
+                    <div class="offer-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <polyline points="12,6 12,12 16,14"/>
+                        </svg>
+                    </div>
+                    <h3>Morning Deal</h3>
+                    <p>Before 10 AM: Coffee + Croissant combo for just <strong>$6!</strong></p>
+                </div>
+            </div>
+            <div class="menu-notes">
+                <div class="notes-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M17 8h1a4 4 0 1 1 0 8h-1"/>
+                        <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V8Z"/>
+                        <line x1="6" y1="1" x2="6" y2="4"/>
+                        <line x1="10" y1="1" x2="10" y2="4"/>
+                        <line x1="14" y1="1" x2="14" y2="4"/>
+                    </svg>
+                </div>
+                <div>
+                    <h3>Customization Options</h3>
+                    <p>
+                        All our beverages can be made with your choice of dairy or plant-based milk alternatives 
+                        including oat, almond, soy, and coconut milk. Ask our barista about seasonal specialties 
+                        and daily fresh-baked items!
+                    </p>
+                    <div class="make-own-note">(Make Own)</div>
+                </div>
+            </div>
+            <div class="menu-cta">
+                <h2>Ready to Try Our Menu?</h2>
+                <p>Visit us today and discover why Athena's Café is the neighborhood's favorite coffee destination.</p>
+                <div class="cta-hours">
+                    <div class="hours-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <polyline points="12,6 12,12 16,14"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <p class="hours-title">Open Daily</p>
+                        <p class="hours-text">Mon-Fri: 6AM-8PM | Sat-Sun: 7AM-9PM</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <div class="footer-logo">
+                            <div class="footer-logo-icon">
+								<img src ="https://i.ibb.co/SDnjdTv8/coffee-logo.png" alt = "coffee-logo" width = "50" height = "50">
+                            </div>
+                            <div>
+                                <span class="footer-logo-text">Athena's Café</span>
+                                <div class="footer-logo-subtitle">Artisan Coffee House</div>
+                            </div>
+                        </div>
+                        <p class="footer-description">
+                            Your neighborhood coffee shop where community meets quality. 
+                            Crafting perfect moments, one cup at a time.
+                        </p>
+                    </div>
+                    <div class="footer-section">
+                        <h3 class="footer-title">Quick Links</h3>
+                        <div class="footer-links">
+                            <a href="index.html" class="footer-link">Home</a>
+                            <a href="menu.html" class="footer-link">Menu & Prices</a>
+                            <a href="events.html" class="footer-link">Events</a>
+                        </div>
+                    </div>
+                    <div class="footer-section">
+                        <h3 class="footer-title">Contact</h3>
+                        <div class="footer-contact">
+                            <div class="footer-contact-item">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                    <circle cx="12" cy="10" r="3"/>
+                                </svg>
+                                <div>
+                                    <p>Moret Street, Espana Blvd, </p>
+                                    <p class="text-muted">Manila</p>
+                                </div>
+                            </div>
+                            <div class="footer-contact-item">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                </svg>
+                                <p>(02) 8256-4398</p>
+                            </div>
+                            <p>athenascafe@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="footer-section">
+                        <h3 class="footer-title">Hours</h3>
+                        <div class="footer-hours">
+                            <div class="footer-hours-header">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <polyline points="12,6 12,12 16,14"/>
+                                </svg>
+                                <span>Open Daily</span>
+                            </div>
+                            <div class="footer-hours-list">
+                                <p>Mon-Fri: 6:00 AM - 8:00 PM</p>
+                                <p>Sat-Sun: 7:00 AM - 9:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p class="copyright">
+                        © 2024 Athena's Café. All rights reserved. | Managed by Athena Del Alcazar
+                    </p>
+                    <div class="social-links">
+                        <span>Follow us:</span>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Twitter</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

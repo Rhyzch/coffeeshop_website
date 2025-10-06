@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Athena's Café - Events</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+		<div class="nav-container">
+			<input type="checkbox" id="menu-toggle" style="display: none;">
+
+			<div class="nav-content">
+				<div class="nav-logo">
+					<div class="logo-icon">
+						<img src="https://i.ibb.co/SDnjdTv8/coffee-logo.png" alt="coffee-logo" width="50" height="50">
+					</div>
+					<div>
+						<span class="logo-text">Athena's Café</span>
+						<div class="logo-subtitle">Artisan Coffee House</div>
+					</div>
+				</div>
+				<div class="nav-links">
+					<a href="index.html" class="nav-link">Home</a>
+					<a href="menu.html" class="nav-link">Menu</a>
+					<a href="events.html" class="nav-link active">Events</a>
+				</div>
+
+				<label for="menu-toggle" class="mobile-menu-btn">
+					<svg id="menu-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+						<line x1="4" y1="6" x2="20" y2="6"/>
+						<line x1="4" y1="12" x2="20" y2="12"/>
+						<line x1="4" y1="18" x2="20" y2="18"/>
+					</svg>
+					<svg id="close-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: none;">
+						<line x1="18" y1="6" x2="6" y2="18"/>
+						<line x1="6" y1="6" x2="18" y2="18"/>
+					</svg>
+				</label>
+			</div>
+
+			<div class="mobile-menu" id="mobile-menu">
+				<a href="index.html" class="mobile-link">Home</a>
+				<a href="menu.html" class="mobile-link">Menu</a>
+				<a href="events.html" class="mobile-link active">Events</a>
+			</div>
+		</div>
+	</nav>
+    <main class="events-page">
+        <div class="container">
+            <div class="page-header">
+                <div class="page-icon">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                        <line x1="16" y1="2" x2="16" y2="6"/>
+                        <line x1="8" y1="2" x2="8" y2="6"/>
+                        <line x1="3" y1="10" x2="21" y2="10"/>
+                    </svg>
+                </div>
+                <h1>Upcoming Events at Athena's Café</h1>
+                <p>Join our vibrant community for special events and activities that bring coffee lovers together</p>
+            </div>
+            <div class="events-image">
+                <img src="https://images.unsplash.com/photo-1639711224752-f9ea7116488c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjYWYlQzMlQTklMjBpbnRlcmlvciUyMGV2ZW50cyUyMG11c2ljfGVufDF8fHx8MTc1NzYwNTY1NHww&ixlib=rb-4.1.0&q=80&w=1080" alt="Café interior with events and music">
+            </div>
+            <div class="timeline">
+                <div class="timeline-line"></div>
+                <div class="timeline-events">
+                    <div class="timeline-event left">
+                        <div class="timeline-dot"></div>
+                        <div class="event-card featured">
+                            <div class="featured-badge">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                                </svg>
+                                <span>Featured Event</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                                </svg>
+                            </div>
+                            
+                            <div class="event-content">
+                                <div class="event-header">
+                                    <div class="event-icon featured">
+                                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M9 18V5l12-2v13"/>
+                                            <circle cx="6" cy="18" r="3"/>
+                                            <circle cx="18" cy="16" r="3"/>
+                                        </svg>
+                                    </div>
+                                    <div class="event-title">
+                                        <div class="event-category">Music & Entertainment</div>
+                                        <h3>Live Acoustic Sessions</h3>
+                                    </div>
+                                </div>
+                                
+                                <p>Enjoy live acoustic performances by local artists every Friday evening from 7-9 PM. Intimate setting with great coffee and community vibes.</p>
+                                
+                                <div class="event-time">
+                                    <div class="time-icon">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <circle cx="12" cy="12" r="10"/>
+                                            <polyline points="12,6 12,12 16,14"/>
+                                        </svg>
+                                    </div>
+                                    <span>Every Friday, 7-9 PM</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-event right">
+                        <div class="timeline-dot"></div>
+                        <div class="event-card">
+                            <div class="event-content">
+                                <div class="event-header">
+                                    <div class="event-icon">
+                                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M18 8h1a4 4 0 0 1 0 8h-1"/>
+                                            <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/>
+                                            <line x1="6" y1="1" x2="6" y2="4"/>
+                                            <line x1="10" y1="1" x2="10" y2="4"/>
+                                            <line x1="14" y1="1" x2="14" y2="4"/>
+                                        </svg>
+                                    </div>
+                                    <div class="event-title">
+                                        <div class="event-category">Learning & Skills</div>
+                                        <h3>Latte Art Workshops</h3>
+                                    </div>
+                                </div>
+                                
+                                <p>Learn the art of creating beautiful latte designs! Our expert baristas will teach you techniques to make stunning coffee art at home.</p>
+                                
+                                <div class="event-time">
+                                    <div class="time-icon">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <circle cx="12" cy="12" r="10"/>
+                                            <polyline points="12,6 12,12 16,14"/>
+                                        </svg>
+                                    </div>
+                                    <span>Saturdays, 2-4 PM</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-event left">
+                        <div class="timeline-dot"></div>
+                        <div class="event-card">
+                            <div class="event-content">
+                                <div class="event-header">
+                                    <div class="event-icon">
+                                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                                            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+                                        </svg>
+                                    </div>
+                                    <div class="event-title">
+                                        <div class="event-category">Literature & Discussion</div>
+                                        <h3>Book Club Gatherings</h3>
+                                    </div>
+                                </div>
+                                
+                                <p>Join our monthly book club where coffee lovers discuss literature. This month we're reading 'The Seven Husbands of Evelyn Hugo'.</p>
+                                
+                                <div class="event-time">
+                                    <div class="time-icon">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <circle cx="12" cy="12" r="10"/>
+                                            <polyline points="12,6 12,12 16,14"/>
+                                        </svg>
+                                    </div>
+                                    <span>First Sunday of each month, 3 PM</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-event right">
+                        <div class="timeline-dot"></div>
+                        <div class="event-card">
+                            <div class="event-content">
+                                <div class="event-header">
+                                    <div class="event-icon">
+                                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                                            <circle cx="9" cy="7" r="4"/>
+                                            <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+                                            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                                        </svg>
+                                    </div>
+                                    <div class="event-title">
+                                        <div class="event-category">Social & Networking</div>
+                                        <h3>Community Meetups</h3>
+                                    </div>
+                                </div>
+                                
+                                <p>Connect with neighbors and make new friends at our weekly community social hours. Perfect for networking and building local connections.</p>
+                                
+                                <div class="event-time">
+                                    <div class="time-icon">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <circle cx="12" cy="12" r="10"/>
+                                            <polyline points="12,6 12,12 16,14"/>
+                                        </svg>
+                                    </div>
+                                    <span>Wednesdays, 6-8 PM</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-event left">
+                        <div class="timeline-dot"></div>
+                        <div class="event-card featured">
+                            <div class="featured-badge">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                                </svg>
+                                <span>Featured Event</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                                </svg>
+                            </div>
+                            
+                            <div class="event-content">
+                                <div class="event-header">
+                                    <div class="event-icon featured">
+                                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                                        </svg>
+                                    </div>
+                                    <div class="event-title">
+                                        <div class="event-category">Coffee Education</div>
+                                        <h3>Coffee Cupping Sessions</h3>
+                                    </div>
+                                </div>
+                                
+                                <p>Discover the nuances of different coffee beans in our guided cupping sessions. Learn to identify flavors, aromas, and brewing techniques.</p>
+                                
+                                <div class="event-time">
+                                    <div class="time-icon">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <circle cx="12" cy="12" r="10"/>
+                                            <polyline points="12,6 12,12 16,14"/>
+                                        </svg>
+                                    </div>
+                                    <span>Second Saturday of each month, 11 AM</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="private-events">
+                <div class="private-events-content">
+                    <div class="private-events-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                    </div>
+                    <h2>Want to Host an Event?</h2>
+                    <p>Athena's Café is available for private events, meetings, and celebrations. Our cozy atmosphere and exceptional service make us perfect for your special occasion!</p>
+                    
+                    <div class="contact-grid">
+                        <div class="contact-method">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                            <p class="method-title">Call Us</p>
+                            <p>(02) 8256-4398</p>
+                        </div>
+                        <div class="contact-method">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                            <p class="method-title">Email</p>
+                            <p>athenascafe@gmail.com</p>
+                        </div>
+                        <div class="contact-method">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                            <p class="method-title">Visit Us</p>
+                            <p>Moret Street, Espana Blvd, Manila</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="community-notice">
+                <div class="notice-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 8h1a4 4 0 0 1 0 8h-1"/>
+                        <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/>
+                        <line x1="6" y1="1" x2="6" y2="4"/>
+                        <line x1="10" y1="1" x2="10" y2="4"/>
+                        <line x1="14" y1="1" x2="14" y2="4"/>
+                    </svg>
+                </div>
+                <div>
+                    <h3>Community Corner</h3>
+                    <div class="notice-content">
+                        <p>
+                            All events are open to the public and designed to bring our community together. 
+                            Most events are free to attend - just purchase your favorite drink and enjoy!
+                        </p>
+                        <p>
+                            Follow us on social media for updates, special announcements, and behind-the-scenes 
+                            content from our events.
+                        </p>
+                        <div class="hashtags">
+                            <span class="hashtag">#BeanAndBrewEvents</span>
+                            <span class="hashtag">#CoffeeCommunity</span>
+                            <span class="hashtag">#LocalEvents</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <div class="footer-logo">
+                            <div class="footer-logo-icon">
+                                <img src ="https://i.ibb.co/SDnjdTv8/coffee-logo.png" alt = "coffee-logo" width = "50" height = "50">
+                            </div>
+                            <div>
+                                <span class="footer-logo-text">Athena's Café</span>
+                                <div class="footer-logo-subtitle">Artisan Coffee House</div>
+                            </div>
+                        </div>
+                        <p class="footer-description">
+                            Your neighborhood coffee shop where community meets quality. 
+                            Crafting perfect moments, one cup at a time.
+                        </p>
+                    </div>
+                    <div class="footer-section">
+                        <h3 class="footer-title">Quick Links</h3>
+                        <div class="footer-links">
+                            <a href="index.html" class="footer-link">Home</a>
+                            <a href="menu.html" class="footer-link">Menu & Prices</a>
+                            <a href="events.html" class="footer-link">Events</a>
+                        </div>
+                    </div>
+                    <div class="footer-section">
+                        <h3 class="footer-title">Contact</h3>
+                        <div class="footer-contact">
+                            <div class="footer-contact-item">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                    <circle cx="12" cy="10" r="3"/>
+                                </svg>
+                                <div>
+                                    <p>Moret Street, Espana Blvd, </p>
+                                    <p class="text-muted">Manila</p>
+                                </div>
+                            </div>
+                            <div class="footer-contact-item">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                </svg>
+                                <p>(02) 8256-4398</p>
+                            </div>
+                            <p>athenascafe@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="footer-section">
+                        <h3 class="footer-title">Hours</h3>
+                        <div class="footer-hours">
+                            <div class="footer-hours-header">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <polyline points="12,6 12,12 16,14"/>
+                                </svg>
+                                <span>Open Daily</span>
+                            </div>
+                            <div class="footer-hours-list">
+                                <p>Mon-Fri: 6:00 AM - 8:00 PM</p>
+                                <p>Sat-Sun: 7:00 AM - 9:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p class="copyright">
+                        © 2024 Athena's Café. All rights reserved. | Managed by Athena Del Alcazar
+                    </p>
+                    <div class="social-links">
+                        <span>Follow us:</span>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Twitter</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
